@@ -1,0 +1,31 @@
+[
+  {
+    "action": "search",
+    "requests": [
+      {
+        "query": "work modest",
+        "category": "shirt",
+        "audience": "women",
+        "max_price_aed": 130,
+        "limit": 3
+      },
+      {
+        "query": "walking casual",
+        "category": "sneakers",
+        "max_price_aed": 100,
+        "limit": 3
+      }
+    ]
+  },
+  {
+    "action": "refine",
+    "target": 0,
+    "changes": {
+      "max_price_aed": 90
+    }
+  },
+  {
+    "action": "unsupported",
+    "reason": "The catalogue cannot modify records or purchase products."
+  }
+]

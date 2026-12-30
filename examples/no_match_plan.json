@@ -1,0 +1,9 @@
+{
+  "action": "search",
+  "requests": [
+    {
+      "category": "blazer",
+      "max_price_aed": 30
+    }
+  ]
+}

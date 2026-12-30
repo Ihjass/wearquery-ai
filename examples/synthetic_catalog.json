@@ -1,0 +1,366 @@
+[
+  {
+    "id": "F01",
+    "name": "Cotton work shirt",
+    "brand": "Fictional Demo Label",
+    "category": "shirt",
+    "audience": "women",
+    "color": "white",
+    "price_aed": 79,
+    "material": "cotton",
+    "description": "Breathable button-up office shirt with modest long sleeves",
+    "tags": [
+      "work",
+      "formal",
+      "modest"
+    ]
+  },
+  {
+    "id": "F02",
+    "name": "Relaxed linen shirt",
+    "brand": "Fictional Demo Label",
+    "category": "shirt",
+    "audience": "women",
+    "color": "beige",
+    "price_aed": 115,
+    "material": "linen",
+    "description": "Lightweight summer office shirt with long sleeves",
+    "tags": [
+      "work",
+      "summer",
+      "modest"
+    ]
+  },
+  {
+    "id": "F03",
+    "name": "Tailored cotton shirt",
+    "brand": "Fictional Demo Label",
+    "category": "shirt",
+    "audience": "men",
+    "color": "blue",
+    "price_aed": 95,
+    "material": "cotton",
+    "description": "Business casual long sleeve shirt",
+    "tags": [
+      "work",
+      "casual"
+    ]
+  },
+  {
+    "id": "F04",
+    "name": "Soft casual shirt",
+    "brand": "Fictional Demo Label",
+    "category": "shirt",
+    "audience": "men",
+    "color": "green",
+    "price_aed": 59,
+    "material": "cotton",
+    "description": "Relaxed weekend shirt",
+    "tags": [
+      "casual",
+      "everyday"
+    ]
+  },
+  {
+    "id": "F05",
+    "name": "Wide leg trousers",
+    "brand": "Fictional Demo Label",
+    "category": "trousers",
+    "audience": "women",
+    "color": "black",
+    "price_aed": 99,
+    "material": "cotton blend",
+    "description": "Full length tailored trousers for office wear",
+    "tags": [
+      "work",
+      "modest"
+    ]
+  },
+  {
+    "id": "F06",
+    "name": "Straight trousers",
+    "brand": "Fictional Demo Label",
+    "category": "trousers",
+    "audience": "women",
+    "color": "beige",
+    "price_aed": 89,
+    "material": "linen blend",
+    "description": "Lightweight full length office trousers",
+    "tags": [
+      "work",
+      "summer",
+      "modest"
+    ]
+  },
+  {
+    "id": "F07",
+    "name": "Chino trousers",
+    "brand": "Fictional Demo Label",
+    "category": "trousers",
+    "audience": "men",
+    "color": "navy",
+    "price_aed": 109,
+    "material": "cotton",
+    "description": "Straight fit everyday work chinos",
+    "tags": [
+      "work",
+      "casual"
+    ]
+  },
+  {
+    "id": "F08",
+    "name": "Cotton maxi dress",
+    "brand": "Fictional Demo Label",
+    "category": "dress",
+    "audience": "women",
+    "color": "green",
+    "price_aed": 135,
+    "material": "cotton",
+    "description": "Long sleeve modest full length dress",
+    "tags": [
+      "modest",
+      "casual",
+      "summer"
+    ]
+  },
+  {
+    "id": "F09",
+    "name": "Evening midi dress",
+    "brand": "Fictional Demo Label",
+    "category": "dress",
+    "audience": "women",
+    "color": "black",
+    "price_aed": 179,
+    "material": "viscose",
+    "description": "Dress for evening occasions",
+    "tags": [
+      "evening",
+      "party"
+    ]
+  },
+  {
+    "id": "F10",
+    "name": "White rayon kurta",
+    "brand": "Fictional Demo Label",
+    "category": "kurta",
+    "audience": "women",
+    "color": "white",
+    "price_aed": 69,
+    "material": "rayon",
+    "description": "Lightweight long sleeve tunic for daily wear",
+    "tags": [
+      "modest",
+      "casual"
+    ]
+  },
+  {
+    "id": "F11",
+    "name": "Embroidered green kurta",
+    "brand": "Fictional Demo Label",
+    "category": "kurta",
+    "audience": "women",
+    "color": "green",
+    "price_aed": 119,
+    "material": "cotton",
+    "description": "Embroidered long sleeve traditional tunic",
+    "tags": [
+      "modest",
+      "occasion"
+    ]
+  },
+  {
+    "id": "F12",
+    "name": "Navy cotton kurta",
+    "brand": "Fictional Demo Label",
+    "category": "kurta",
+    "audience": "men",
+    "color": "navy",
+    "price_aed": 85,
+    "material": "cotton",
+    "description": "Long sleeve traditional tunic",
+    "tags": [
+      "casual"
+    ]
+  },
+  {
+    "id": "F13",
+    "name": "Everyday white sneakers",
+    "brand": "Fictional Demo Label",
+    "category": "sneakers",
+    "audience": "unisex",
+    "color": "white",
+    "price_aed": 89,
+    "material": "canvas",
+    "description": "Low top casual walking sneakers",
+    "tags": [
+      "casual",
+      "walking"
+    ]
+  },
+  {
+    "id": "F14",
+    "name": "Black running sneakers",
+    "brand": "Fictional Demo Label",
+    "category": "sneakers",
+    "audience": "men",
+    "color": "black",
+    "price_aed": 149,
+    "material": "mesh",
+    "description": "Breathable lightweight sports sneakers",
+    "tags": [
+      "sports",
+      "running"
+    ]
+  },
+  {
+    "id": "F15",
+    "name": "Pink sports sneakers",
+    "brand": "Fictional Demo Label",
+    "category": "sneakers",
+    "audience": "women",
+    "color": "pink",
+    "price_aed": 99,
+    "material": "mesh",
+    "description": "Lightweight sports walking sneakers",
+    "tags": [
+      "sports",
+      "walking"
+    ]
+  },
+  {
+    "id": "F16",
+    "name": "Grey walking sneakers",
+    "brand": "Fictional Demo Label",
+    "category": "sneakers",
+    "audience": "unisex",
+    "color": "grey",
+    "price_aed": 65,
+    "material": "mesh",
+    "description": "Everyday walking sneakers",
+    "tags": [
+      "casual",
+      "walking"
+    ]
+  },
+  {
+    "id": "F17",
+    "name": "Canvas tote bag",
+    "brand": "Fictional Demo Label",
+    "category": "bag",
+    "audience": "unisex",
+    "color": "beige",
+    "price_aed": 49,
+    "material": "canvas",
+    "description": "Reusable spacious everyday bag",
+    "tags": [
+      "casual",
+      "work"
+    ]
+  },
+  {
+    "id": "F18",
+    "name": "Structured office bag",
+    "brand": "Fictional Demo Label",
+    "category": "bag",
+    "audience": "women",
+    "color": "brown",
+    "price_aed": 159,
+    "material": "faux leather",
+    "description": "Structured laptop tote for work",
+    "tags": [
+      "work",
+      "laptop"
+    ]
+  },
+  {
+    "id": "F19",
+    "name": "Cotton hoodie",
+    "brand": "Fictional Demo Label",
+    "category": "hoodie",
+    "audience": "unisex",
+    "color": "grey",
+    "price_aed": 85,
+    "material": "cotton",
+    "description": "Soft casual hooded sweatshirt",
+    "tags": [
+      "casual",
+      "winter"
+    ]
+  },
+  {
+    "id": "F20",
+    "name": "Black sports hoodie",
+    "brand": "Fictional Demo Label",
+    "category": "hoodie",
+    "audience": "women",
+    "color": "black",
+    "price_aed": 99,
+    "material": "polyester",
+    "description": "Lightweight activewear hooded sweatshirt",
+    "tags": [
+      "sports",
+      "casual"
+    ]
+  },
+  {
+    "id": "F21",
+    "name": "Beige office blazer",
+    "brand": "Fictional Demo Label",
+    "category": "blazer",
+    "audience": "women",
+    "color": "beige",
+    "price_aed": 175,
+    "material": "linen blend",
+    "description": "Longline tailored blazer for office wear",
+    "tags": [
+      "work",
+      "modest",
+      "formal"
+    ]
+  },
+  {
+    "id": "F22",
+    "name": "Navy business blazer",
+    "brand": "Fictional Demo Label",
+    "category": "blazer",
+    "audience": "men",
+    "color": "navy",
+    "price_aed": 220,
+    "material": "wool blend",
+    "description": "Formal business jacket",
+    "tags": [
+      "work",
+      "formal"
+    ]
+  },
+  {
+    "id": "F23",
+    "name": "Brown round sunglasses",
+    "brand": "Fictional Demo Label",
+    "category": "sunglasses",
+    "audience": "unisex",
+    "color": "brown",
+    "price_aed": 55,
+    "material": "acetate",
+    "description": "Round everyday sunglasses",
+    "tags": [
+      "casual",
+      "summer"
+    ]
+  },
+  {
+    "id": "F24",
+    "name": "Black oversized sunglasses",
+    "brand": "Fictional Demo Label",
+    "category": "sunglasses",
+    "audience": "women",
+    "color": "black",
+    "price_aed": 79,
+    "material": "acetate",
+    "description": "Oversized sunglasses for sunny days",
+    "tags": [
+      "casual",
+      "summer"
+    ]
+  }
+]
